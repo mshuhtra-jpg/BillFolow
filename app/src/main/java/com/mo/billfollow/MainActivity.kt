@@ -8,10 +8,9 @@ import com.mo.billfollow.ui.theme.BillFollowTheme
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-
         setContent {
             BillFollowTheme {
-                AppNavigation()
+                HomeScreen()
             }
         }
     }
